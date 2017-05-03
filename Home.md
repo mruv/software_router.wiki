@@ -3,7 +3,7 @@
 
 Welcome to the software_router wiki!
 
-The picture below shows a routing architecture
+The picture below shows a sample routing architecture
 
 ***
 
