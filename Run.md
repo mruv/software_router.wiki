@@ -33,7 +33,7 @@ The server takes a single argument as parameter : port
 Starting the router is as simple as starting the server. The router takes 3 command line arguments:
 
 * **port**
-* **neighboring router ip**
+* **neighboring router IP**
 * **neighboring router port**
 
 **e.g**
@@ -41,4 +41,8 @@ Starting the router is as simple as starting the server. The router takes 3 comm
 **./router**  _6667_  _10.277.100.1_  _6666_
 
  
+***
+
+**_Corrections, questions and suggestions always welcome [ vrubben@outlook.com ]_**
+
 ***
