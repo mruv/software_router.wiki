@@ -13,3 +13,12 @@ The picture below shows a routing architecture
 
 
 ***
+
+This wiki is organized into:
+* _Introduction_
+* _Overview_
+* _Compile_
+* _Run_
+* _A working example (running the server, clients and routers)_
+
+***
